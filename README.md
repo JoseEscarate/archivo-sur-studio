@@ -1,6 +1,6 @@
 # Archivo Sur Studio
 
-Sitio web estático de Archivo Sur Studio, dedicado a comunicación y narrativa digital.
+Sitio web estático de Archivo Sur Studio: prensa, análisis y narrativa digital.
 
 ## Desarrollo local
 
