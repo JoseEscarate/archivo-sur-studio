@@ -183,8 +183,18 @@ if (lightbox && lbImg && lbCaption && lbTitle && lbCounter && lbPrev && lbNext) 
     }
 
     const figures = Array.from(entry.querySelectorAll(".column-gallery figure"));
+    const colTitle = entry.getAttribute("data-column-title") || "Bitácora";
     figures.forEach((fig, idx) => {
+      fig.setAttribute("tabindex", "0");
+      fig.setAttribute("role", "button");
+      fig.setAttribute("aria-label", `Ampliar lámina ${idx + 1} de ${colTitle}`);
       fig.addEventListener("click", () => openLightbox(entry, idx, fig));
+      fig.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openLightbox(entry, idx, fig);
+        }
+      });
     });
   });
 
@@ -205,6 +215,22 @@ if (lightbox && lbImg && lbCaption && lbTitle && lbCounter && lbPrev && lbNext) 
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
       stepSlide(1);
+    } else if (event.key === "Tab") {
+      const focusables = Array.from(
+        lightbox.querySelectorAll("button:not([disabled])")
+      );
+      if (focusables.length === 0) {
+        return;
+      }
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     }
   });
 

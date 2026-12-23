@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     >
     <link rel="stylesheet" href="styles.css">
@@ -49,6 +49,8 @@
             alt=""
             width="44"
             height="44"
+            fetchpriority="high"
+            decoding="async"
           >
           <span class="brand-text">
             <span class="brand-title">Archivo Sur <span>Studio</span></span>
@@ -80,12 +82,12 @@
     <main id="contenido">
       <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
         <div class="hero-meta mono">
-          <span>Prensa, análisis y narrativa digital.</span>
+          <span>Medio propio · Estrategia · Web</span>
           <span>Santiago de Chile · 33° 26′ S</span>
         </div>
 
-        <div class="hero-content" id="manifiesto-intro">
-          <p class="eyebrow"><span class="status-dot"></span> Estudio editorial e infraestructura independiente · Santiago de Chile</p>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> Estudio independiente · Edición activa</p>
           <h1 id="hero-title">
             No fabricamos ruido.<br>
             Unimos <span>prensa crítica,</span><br>
@@ -95,9 +97,9 @@
 
           <div class="hero-bottom">
             <p class="hero-intro">
-              Operamos en dos frentes complementarios: producimos prensa, análisis y columnas
-              de opinión propias, y dirigimos estrategias comunicacionales y plataformas digitales
-              para proyectos que exigen rigor y autonomía técnica.
+              Producimos prensa, análisis y columnas propias. Al mismo tiempo, dirigimos
+              estrategias comunicacionales y construimos plataformas web para proyectos
+              que exigen criterio editorial y autonomía técnica.
             </p>
             <div class="hero-actions">
               <a class="text-link text-link-primary" href="#bitacora">Leer última columna <span aria-hidden="true">↓</span></a>
@@ -363,7 +365,7 @@
               velocidad en el papel hasta que toca mirar el fondo del río.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -403,7 +405,6 @@
                 <figcaption class="mono">08 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="estado" data-column-title="La planta y el aplausómetro">
@@ -419,7 +420,7 @@
               de reemplazar la administración del Estado por el espectáculo mediático.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -455,7 +456,6 @@
                 <figcaption class="mono">07 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="trabajo" data-column-title="Espanto">
@@ -471,7 +471,7 @@
               entre la vida sin ingresos y las explicaciones oficiales sobre el desempleo.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -515,7 +515,6 @@
                 <figcaption class="mono">09 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="tecnologia estado" data-column-title="Cuando el futuro viene con peaje">
@@ -531,7 +530,7 @@
               Contraloría y la pregunta por la soberanía de datos en la modernización estatal.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -583,7 +582,6 @@
                 <figcaption class="mono">11 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="tecnologia" data-column-title="La tarde en que (no) se cayó la correa">
@@ -599,7 +597,7 @@
               depende de servicios digitales que damos por sentados.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -647,7 +645,6 @@
                 <figcaption class="mono">10 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="ddhh" data-column-title="El fuero del negacionismo">
@@ -663,7 +660,7 @@
               de convertir la memoria histórica en una opinión más.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -695,7 +692,6 @@
                 <figcaption class="mono">06 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
 
           <article class="journal-entry" data-topics="tecnologia estado" data-column-title="Nadie se salva solo con wifi">
@@ -711,7 +707,7 @@
               confundir conexión con comunidad.
             </p>
             <div class="column-controls">
-              <button type="button" class="column-open-btn mono" data-open-lightbox>Abrir visor ampliado ↗</button>
+              <button type="button" class="column-open-btn mono" data-open-lightbox>Ampliar láminas ↗</button>
               <div class="column-nav-btns">
                 <button type="button" class="carousel-btn" data-scroll-dir="-1" aria-label="Desplazar láminas a la izquierda">←</button>
                 <button type="button" class="carousel-btn" data-scroll-dir="1" aria-label="Desplazar láminas a la derecha">→</button>
@@ -743,7 +739,6 @@
                 <figcaption class="mono">06 / Cierre</figcaption>
               </figure>
             </div>
-            <p class="column-hint mono">Desliza o haz clic en una lámina para leer en pantalla completa <span aria-hidden="true">→</span></p>
           </article>
         </div>
       </section>
@@ -780,7 +775,7 @@
         <div class="lightbox-header">
           <div class="lightbox-meta">
             <span class="lightbox-counter mono" id="lightbox-counter">01 / 08</span>
-            <h3 class="lightbox-title" id="lightbox-title">Agua turbia</h3>
+            <h2 class="lightbox-title" id="lightbox-title">Agua turbia</h2>
           </div>
           <button type="button" class="lightbox-close mono" data-lightbox-close aria-label="Cerrar visor">Cerrar ×</button>
         </div>
